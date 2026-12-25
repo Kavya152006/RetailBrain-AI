@@ -1,0 +1,5 @@
+store_id,week,transaction_rows,preliminary_sales_inr,verification_status
+S001,Week 1,8,840,UNVERIFIED
+S002,Week 1,5,595,UNVERIFIED
+S001,Week 2,7,4260,UNVERIFIED
+S002,Week 2,7,992,UNVERIFIED

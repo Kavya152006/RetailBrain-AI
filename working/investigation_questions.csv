@@ -1,0 +1,7 @@
+issue_id,store_id,date,question_to_shop_owner,required_evidence,status
+I001,S001,2026-12-02,Are both recorded purchases included in the daily report?,POS transaction receipt,OPEN
+I002,S001,2026-12-03,Why does the daily report show ₹190 instead of ₹95?,POS and online sales records,OPEN
+I003,S001,2026-12-05,Why does the daily report show ₹285 instead of ₹135?,Daily sales register,OPEN
+I004,S001,2026-12-06,Was there a sale of ₹80 without a transaction record?,Receipt or sales register,OPEN
+I005,S002,2026-12-07,Was there a sale of ₹120 without a transaction record?,Receipt or sales register,OPEN
+I006,S002,2026-12-14,Was the 5 percent discount applied correctly?,Original customer bill,OPEN

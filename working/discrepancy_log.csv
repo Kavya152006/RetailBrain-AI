@@ -1,0 +1,9 @@
+store_id,sale_date,transaction_sales_inr,reported_sales_inr,issue,investigation_status
+S001,2026-12-02,160,130,Sales mismatch,UNRESOLVED
+S001,2026-12-03,95,190,Sales mismatch,UNRESOLVED
+S002,2026-12-03,320,160,Duplicate upload T006,EXPLAINED_DUPLICATE
+S001,2026-12-05,135,285,Sales mismatch,UNRESOLVED
+S001,2026-12-06,0,80,No transaction records,UNRESOLVED
+S002,2026-12-07,0,120,No transaction records,UNRESOLVED
+S002,2026-12-14,152,160,Sales mismatch,UNRESOLVED
+S001,2026-12-13,,,Missing daily report,MISSING

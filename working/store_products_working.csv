@@ -1,0 +1,5 @@
+store_id,store_name,location,product_id,product_name,unit_price
+S001,College Corner,Near College,P001,White Bread,40
+S001,College Corner,Near College,P002,Whole-Wheat Bread,50
+S002,Greenview Bakery,Residential Area,P001,White Bread,40
+S002,Greenview Bakery,Residential Area,P002,Whole-Wheat Bread,50

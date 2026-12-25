@@ -1,0 +1,5 @@
+store_id,week,transaction_sales_inr,daily_report_sales_inr,unresolved_mismatches,missing_reports,status
+S001,Week 1,840,1135,4,0,UNRESOLVED
+S002,Week 1,595,715,1,0,UNRESOLVED
+S001,Week 2,4260,4180,0,1,INCOMPLETE
+S002,Week 2,992,1000,1,0,UNRESOLVED

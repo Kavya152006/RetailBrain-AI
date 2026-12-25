@@ -1,0 +1,6 @@
+raw_record_id,issue_type,description,decision,status
+R007,DUPLICATE_UPLOAD,Same transaction T006 appears in two upload batches B004 and B005,Exclude R007 from verified totals but preserve original,IDENTIFIED
+R003-R004,SIMILAR_TRANSACTIONS,Same product and quantity but different transaction IDs and customers,Keep both as valid transactions,VERIFIED_VALID
+R019,LARGE_EVENT_ORDER,100 units sold in a college event with reference COL-EVENT-01,Keep as valid event sale; verified against daily report,VERIFIED_VALID
+REP002,CONFIRMED_ZERO,Store reported zero sales,Keep as valid zero,VERIFIED_VALID
+REP025,MISSING_REPORT,No sales report submitted,Keep as missing not zero,VERIFIED_MISSING

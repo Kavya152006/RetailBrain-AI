@@ -1,0 +1,5 @@
+store_id,week,transaction_sales_inr,daily_report_sales_inr,verification_status,notes
+S001,Week 1,840,1135,UNRESOLVED,4 mismatches require investigation
+S002,Week 1,595,715,UNRESOLVED,1 mismatch requires investigation
+S001,Week 2,4260,4180,INCOMPLETE,1 daily report missing
+S002,Week 2,992,1000,UNRESOLVED,1 mismatch requires investigation
